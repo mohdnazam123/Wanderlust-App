@@ -30,7 +30,7 @@ const listingSchema = new Schema({
   type: {
     type: String,
     enum: ["Point"],
-    default: "Point"   // default rakho
+    default: "Point"   
   },
   category: {
   type: String,
@@ -39,7 +39,7 @@ const listingSchema = new Schema({
 },
   coordinates: {
     type: [Number],
-    default: [0, 0]    // default rakho
+    default: [0, 0]    
   },
 },
 

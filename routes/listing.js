@@ -19,13 +19,13 @@ router
     wrapAsync(listingController.createListing)
   );
 
-// New Route
+
 router.get("/new", isLoggedIn, listingController.renderNewForm);
 
 // Search Route
 router.get("/search", wrapAsync(listingController.searchListings));
 
-// ✅ AI Description Generator Route
+
 router.post("/generate-description", isLoggedIn, async (req, res) => {
   try {
     const { title, location, country } = req.body;
@@ -51,7 +51,7 @@ router.post("/generate-description", isLoggedIn, async (req, res) => {
   }
 });
 
-// :id Routes
+
 router
   .route("/:id")
   .get(wrapAsync(listingController.showListing))
@@ -64,7 +64,7 @@ router
   )
   .delete(isLoggedIn, isOwner, wrapAsync(listingController.destroyListing));
 
-// Edit Route
+
 router.get(
   "/:id/edit",
   isLoggedIn,

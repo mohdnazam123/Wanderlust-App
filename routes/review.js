@@ -20,7 +20,7 @@ router.post(
   wrapAsync(reviewController.createReview)
 );
 
-//Delete Review Route
+
 router.delete(
    "/:reviewId",
    isLoggedIn,

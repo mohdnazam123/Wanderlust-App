@@ -19,7 +19,7 @@ const User = require("./models/user.js");
 const listingsRouter = require("./routes/listing.js");
 const reviewsRouter = require("./routes/review.js");
 const userRouter = require("./routes/user.js");
-const bookingRouter = require("./routes/booking.js"); // ✅ Yahan Add Kiya
+const bookingRouter = require("./routes/booking.js");
 
 const dbUrl = process.env.ATLASDB_URL;
 
@@ -82,11 +82,14 @@ app.use((req, res, next) => {
   res.locals.currUser = req.user;
   next();
 });
+app.get("/", (req, res) => {
+  res.redirect("/listings");
+});
 
 app.use("/listings", listingsRouter);
 app.use("/listings/:id/reviews", reviewsRouter);
 app.use("/", userRouter);
-app.use("/bookings", bookingRouter); // ✅ Yahan Add Kiya
+app.use("/bookings", bookingRouter); 
 
 app.all("*", (req, res, next) => {
   next(new ExpressError(404, "Page Not Found"));

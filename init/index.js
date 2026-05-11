@@ -28,7 +28,7 @@ const initDB = async () => {
   }));
 
   await Listing.insertMany(formattedData);
-  console.log("data was initialized ✅");
+  console.log("data was initialized ");
 };
 
 initDB();

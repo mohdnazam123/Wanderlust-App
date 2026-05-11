@@ -10,7 +10,7 @@ router.get("/my-bookings", isLoggedIn, wrapAsync(bookingController.myBookings));
 // Create Booking
 router.post("/:id", isLoggedIn, wrapAsync(bookingController.createBooking));
 
-// Cancel Booking
+
 router.delete("/:bookingId", isLoggedIn, wrapAsync(bookingController.cancelBooking));
 
 module.exports = router;

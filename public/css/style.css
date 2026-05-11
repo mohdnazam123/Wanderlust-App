@@ -9,7 +9,7 @@ body {
   flex: 1;
 }
 
-/* ===== Navbar ===== */
+/*  Navbar */
 .navbar {
   height: auto;
   min-height: 5rem;
@@ -27,7 +27,7 @@ body {
   color: #222222 !important;
 }
 
-/* ===== Search Bar ===== */
+/*  Search Bar */
 .search-inp {
   width: 300px;
   border-radius: 25px;
@@ -41,7 +41,7 @@ body {
   }
 }
 
-/* ===== Footer ===== */
+/*Footer  */
 .f-info-links a {
   text-decoration: none;
   color: #222222;
@@ -78,7 +78,7 @@ body {
   padding: 1rem;
 }
 
-/* ===== Filters ===== */
+/*  Filters  */
 #filters {
   overflow-x: auto;
   padding-bottom: 0.5rem;
@@ -112,7 +112,7 @@ body {
   white-space: nowrap;
 }
 
-/* ===== Card ===== */
+/*  Card  */
 .card {
   border: none !important;
   margin-bottom: 2rem;
@@ -162,7 +162,7 @@ body {
   color: inherit;
 }
 
-/* ===== Card Overlay Effect ===== */
+/*  Card  Effect  */
 .card-img-overlay {
   opacity: 0;
 }
@@ -173,7 +173,7 @@ body {
   border-radius: 1rem !important;
 }
 
-/* ===== Buttons ===== */
+/*  Buttons  */
 .add-btn {
   background-color: #fe424d !important;
   border: none !important;
@@ -184,7 +184,7 @@ body {
   border: none !important;
 }
 
-/* ===== Show Page ===== */
+/*  Show Page  */
 .show-img {
   height: 50vh !important;
   width: 100% !important;
@@ -221,13 +221,13 @@ body {
   }
 }
 
-/* ===== Price Tag ===== */
+/*  Price Tag  */
 .price-tag {
   font-weight: 600;
   color: #222;
 }
 
-/* ===== Mobile Responsive ===== */
+/*  Mobile Responsive  */
 @media (max-width: 576px) {
   .navbar {
     padding: 0.5rem;
@@ -270,15 +270,14 @@ body {
   #map {
     height: 200px !important;
   }
-
-  /* Review cards */
+/* Review cards */
   .card.col-5 {
     width: 95% !important;
     margin: 0 auto 1rem auto !important;
   }
 }
 
-/* ===== Dark Mode ===== */
+/*  Dark Mode  */
 body.dark-mode {
   background-color: #121212 !important;
   color: #e0e0e0 !important;
@@ -340,7 +339,7 @@ body.dark-mode .f-info-links a {
   color: #e0e0e0 !important;
 }
 
-/* Filters */
+
 body.dark-mode .filter {
   color: #e0e0e0 !important;
 }
@@ -352,7 +351,7 @@ body.dark-mode .alert-info {
   border-color: #1e5a7a !important;
 }
 
-/* Headings */
+
 body.dark-mode h1,
 body.dark-mode h2,
 body.dark-mode h3,
@@ -361,7 +360,7 @@ body.dark-mode h5 {
   color: #ffffff !important;
 }
 
-/* Dark Mode Button */
+
 #darkModeBtn {
   transition: transform 0.2s ease;
 }
@@ -370,7 +369,7 @@ body.dark-mode h5 {
   transform: scale(1.1);
 }
 
-/* Navbar Buttons */
+
 .navbar-nav .btn {
   border-radius: 25px !important;
   font-size: 0.9rem;

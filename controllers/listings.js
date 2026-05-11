@@ -5,18 +5,17 @@ const geocoder = NodeGeocoder({
   provider: 'openstreetmap'
 });
 
-// Show all listings
+
 module.exports.index = async (req, res) => {
   const allListings = await Listing.find({});
   res.render("listings/index.ejs", { allListings });
 };
 
-// Render form to create new listing
 module.exports.renderNewForm = (req, res) => { 
   res.render("listings/new.ejs");
 };
 
-// ✅ Show a single listing details — weatherApiKey add kiya
+
 module.exports.showListing = async (req, res) => {
   const { id } = req.params;
   const listing = await Listing.findById(id)
@@ -31,8 +30,8 @@ module.exports.showListing = async (req, res) => {
     req.flash("error", "Listing you requested for does not exist");
     return res.redirect("/listings");
   }
-  const weatherApiKey = process.env.WEATHER_API_KEY; // ✅ Naya
-  res.render("listings/show.ejs", { listing, weatherApiKey }); // ✅ Naya
+  const weatherApiKey = process.env.WEATHER_API_KEY; 
+  res.render("listings/show.ejs", { listing, weatherApiKey }); 
 };
 
 // Create a new listing

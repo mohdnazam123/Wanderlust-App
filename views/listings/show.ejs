@@ -157,12 +157,12 @@
     .openPopup();
 </script>
 
-<!-- ✅ Weather Script -->
+<!--  Weather Script -->
 <script>
 async function getWeather() {
   try {
     const location = "<%= listing.location %>, <%= listing.country %>";
-    const apiKey = "<%= weatherApiKey %>";  <!-- ✅ weatherApiKey use kiya -->
+    const apiKey = "<%= weatherApiKey %>";  
     const res = await fetch(
       `https://api.openweathermap.org/data/2.5/weather?q=${location}&appid=${apiKey}&units=metric`
     );
